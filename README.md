@@ -24,6 +24,12 @@ Status values: **open** (the issue, draft or discussion is still open), **merged
 
 Last checked: 2026-12-01.
 
+## Related work
+
+- The original article: [Please, Don't Terminate Your Customers!](https://www.linkedin.com/pulse/please-dont-terminate-your-customers-francesco-marinoni-moretto-2ypgf/) (LinkedIn, 10 June 2025).
+- The [Agentic Standards Map](https://frmoretto.github.io/agentic-standards-map/), an open, dated map of who is standardising agentic commerce (concept DOI [10.5281/zenodo.23357361](https://doi.org/10.5281/zenodo.23357361)), from which several rows in this repository start.
+- The Agentic AI Foundation's weekly newsletter of 30 November 2026 states that its Protocols and Standards section is built using the AAIF's internal framework together with the Agentic Standards Map ([online version](https://app.lfx.dev/newsletters/agentic-ai-foundation/06425c69-7cbd-4707-a592-700e58e1adf9), may require an LFX sign-in).
+
 ## Disclosure
 
 The author takes part, in a personal capacity, in several of the venues cited here (IETF, W3C, AAIF, UCP) and maintains the [Agentic Standards Map](https://frmoretto.github.io/agentic-standards-map/). His own public comments are not used as evidence.
