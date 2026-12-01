@@ -1,0 +1,13 @@
+# Speed Trap
+
+2025: under operational pressure, verification loops become bottlenecks, and bottlenecks get bypassed.
+2026: features and announcements ship before the rules that would stop them.
+
+| Evidence | Source | Date | Status |
+|---|---|---|---|
+| Without a named "unknown" order state, buyer agents resubmitted the order in 20 runs out of 20 (two models, ten runs each), a duplicate purchase every time; with the state named, they waited 20 times out of 20. | [UCP #1163, measurement comment](https://github.com/Universal-Commerce-Protocol/ucp/issues/1163#issuecomment-7289499346) | 2026-11-30 | open |
+| UCP merged subscriptions while leaving status, modification, pause and cancellation to a separate capability not yet written. In the EU an online withdrawal function applies from 19 June 2026 (art. 11a, Directive 2011/83/EU as amended by Directive (EU) 2023/2673); note that it covers withdrawal in the legal period, not cancelling an ongoing subscription. | [purchase-options.md, Out of scope](https://github.com/Universal-Commerce-Protocol/ucp/blob/main/docs/specification/shopping/extensions/purchase-options.md), [PR #890](https://github.com/Universal-Commerce-Protocol/ucp/pull/890), [Directive (EU) 2023/2673](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L2673) | 2026-11-10; 2026-06-19 | merged |
+| UCP classifies its reference implementation folder as tooling, so changes need two devops-level approvals instead of the Governance Council. | [Universal-Commerce-Protocol/.github PR #100](https://github.com/Universal-Commerce-Protocol/.github/pull/100) | 2026-12-01 | merged |
+| Several AI companies announced support for a robots.txt signal based on an individual draft not yet discussed in the IETF AIPREF working group; participants objected on the list and the chairs answered with a design team without decision power. | [ai-control list](https://mailarchive.ietf.org/arch/msg/ai-control/-gkpnj8R--jVe13oU9tnZ1cDo7Q), [chairs' reply](https://mailarchive.ietf.org/arch/msg/ai-control/XxV1wRACAhHHDScX-igwtDL4__8) | 2026-10-30 to 2026-11-24 | open |
+| The AAIF Security and Privacy November report lists review capacity falling behind contributions as a risk, with 14 open pull requests. | [PR #54](https://github.com/aaif/wg-security-and-privacy/pull/54) | 2026-11-25 | open |
+| The draft W3C Agentic Web charter removes "requires explicit user acknowledgement" from a deliverable and moves confirmation details to informative text. | [w3c/charter-drafts #946](https://github.com/w3c/charter-drafts/issues/946), [#944](https://github.com/w3c/charter-drafts/issues/944) | 2026-11-30 | open |

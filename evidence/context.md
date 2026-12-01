@@ -1,0 +1,13 @@
+# Context Collapse
+
+2025: each agent in a chain may reason well, but lacks the broader context of where an instruction came from and why.
+2026: credential formats exist; who authorised what, for whom and whether it still holds is still being argued.
+
+| Evidence | Source | Date | Status |
+|---|---|---|---|
+| A new IETF draft for authorising agentic workloads excludes the principal's case in its abstract: "This document covers workloads acting on their own behalf. Access on behalf of a user or other principal is out of scope". Call for adoption in the WIMSE working group. | [draft-carleton-workload-authz-grant-02](https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/) | draft 2026-11-02; call until 2026-12-21 | open |
+| Two competing IETF OAuth proposals describe who acted for whom along a chain (Actor Chain, Actor Profile); neither is adopted. | [OAuth list](https://mailarchive.ietf.org/arch/msg/oauth/m_2hHS8OfrXxj1ISfKphVkAZyTo), draft-mw-oauth-actor-chain-03, draft-mcguinness-oauth-actor-profile-01 | 2026-11-20 | open |
+| The draft W3C Agentic Web charter shortens its delegation deliverable, keeping the user's grant but dropping a way for sites to say what authority an action needs and to verify it was granted. | [w3c/charter-drafts PR #948](https://github.com/w3c/charter-drafts/issues/948) | 2026-11-27 | open |
+| In the AAIF Identity and Trust group, the open questions are about the chain: contested revocation in a delegation tree, and proof of delegation across hops. | [#18](https://github.com/aaif/wg-identity-and-trust/issues/18), [#20](https://github.com/aaif/wg-identity-and-trust/issues/20), [#30](https://github.com/aaif/wg-identity-and-trust/issues/30) | 2026-10-14 to 2026-11-12 | open |
+| The IETF agentproto group lists, as a case still to examine, several upstream agents calling the same downstream agent in separate dialogues. Weak evidence: the question is open, a defect is not shown. | [agentproto list](https://mailarchive.ietf.org/arch/msg/agentproto/zLc9oeC7I6euVpl4jTRwOkgviD8) | 2026-12-01 | open |
+| The market moves the chain onto the customer: under Wells Fargo's online access agreement in force from 24 November 2026, instructions from an AI agent using the customer's credentials count as authorised by the customer (s. 15(d)); revoking the agent requires notice by phone or post (s. 15(f), 17(d)), and the customer stays liable until notice arrives. | [Wells Fargo Online Access Agreement](https://www.wellsfargo.com/online-banking/online-access-agreement/upcoming/), [updates page](https://www.wellsfargo.com/online-banking/updates/) | 2026-11-24 | in force |
