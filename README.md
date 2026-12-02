@@ -22,7 +22,7 @@ Each row links a public source and gives the date of the event. Only public mate
 
 Status values: **open** (the issue, draft or discussion is still open), **merged** or **adopted** (the text is in force in that venue), **published** (a final document).
 
-Last checked: 2026-12-01.
+Last checked: 2026-12-02.
 
 ## Related work
 
